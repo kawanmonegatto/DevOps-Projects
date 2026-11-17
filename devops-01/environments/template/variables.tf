@@ -24,5 +24,9 @@ variable "servers" {
     memory    = number
     vcpu      = number
     disk_size = number
+    user_name = string
+    gecos     = string
+    groups    = list(string)
+    hostname  = string
   }))
 }

@@ -31,11 +31,11 @@ module "compute" {
   disk_volume_id = module.storage[each.key].vm_volume_id
 
   user_data = templatefile("${path.root}/../../cloud-init/user_data.yml", {
-    user_name = "main"
-    gecos     = "User Account"
-    groups    = ["adm", "sudo", "users"]
+    user_name = each.value.user_name
+    gecos     = each.value.gecos
+    groups    = each.value.groups
     ssh_key   = var.ssh_public_key
-    hostname : "libvirt"
+    hostname  = each.value.hostname
   })
 
   network_config = file("${path.root}/../../cloud-init/network_config.yml")
