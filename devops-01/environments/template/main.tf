@@ -15,7 +15,7 @@ module "storage" {
   for_each = var.servers
 
   base_volume_name = "${each.key}-base.qcow2"
-  base_image_url   = var.base_image_url
+  base_image_url   = ""
   vm_volume_name   = "${each.key}-disk.qcow2"
   vm_capacity      = each.value.disk_size
 }

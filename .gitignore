@@ -1,6 +1,7 @@
 # .tfstate files (contains plain-text infrastructure secrets and states)
 *.tfstate
 *.tfstate.*
+*.lock.hcl
 
 # Crash log files
 crash.log
@@ -12,3 +13,7 @@ crash.*.log
 
 # Ignore explicit plan files (adjust the naming pattern to match your workflow)
 *tfplan*
+
+# Ignore cert files
+*.pem
+*.csv

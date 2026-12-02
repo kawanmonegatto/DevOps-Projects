@@ -1,10 +1,10 @@
 variable "ssh_public_key" {
   type = string
+  sensitive = true
 }
 
 variable "base_image_url" {
   type    = string
-  default = "https://cloud-images.ubuntu.com/noble/current/noble-server-cloudimg-amd64.img"
 }
 
 variable "network" {

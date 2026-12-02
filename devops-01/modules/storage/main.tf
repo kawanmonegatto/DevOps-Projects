@@ -1,5 +1,5 @@
 # Base Image Pool
-resource "libvirt_pool" "main_pool" {
+resource "libvirt_pool" "data" {
   name = var.pool_name
   type = "dir"
   target = {
@@ -9,27 +9,32 @@ resource "libvirt_pool" "main_pool" {
 
 # Download base image
 resource "libvirt_volume" "base" {
-  name = var.base_volume_name
-  pool = var.pool
-
-  create = {
-    content = {
-      url = var.base_image_url
-    }
-  }
-
+  name     = "base.qcow2"
+  pool     = libvirt_pool.data.name
+  capacity = var.vm_capacity
   target = {
     format = {
       type = "qcow2"
+    }
+  }
+  create = {
+    content = { 
+      url = var.base_image_url
     }
   }
 }
 
 # CoW overlay for VM disk
 resource "libvirt_volume" "vm" {
-  name     = "vm.qcow2"
-  pool     = "default"
-  capacity = 10737418240
+  name     = "overlay.qcow2"
+  pool     = libvirt_pool.data.name
+  capacity = var.vm_capacity
+
+  target = {
+    format = {
+      type = "qcow2"
+    }
+  }
 
   backing_store = {
     path   = libvirt_volume.base.path

@@ -1,17 +1,11 @@
 variable "pool_name" {
   type = string
-  default = "image_cluster"
+  default = "default"
 }
 
 variable "pool_path" {
   type = string
-  description = "value"
   default = "/var/lib/libvirt/images/"
-}
-
-variable "pool" {
-  type    = string
-  default = "main_pool"
 }
 
 variable "base_volume_name" {
@@ -20,13 +14,15 @@ variable "base_volume_name" {
 
 variable "base_image_url" {
   type = string
+  default = "https://cloud-images.ubuntu.com/releases/resolute/release/ubuntu-26.04-server-cloudimg-amd64.img"
 }
 
 variable "vm_volume_name" {
   type = string
+  default = "default"
 }
 
 variable "vm_capacity" {
   type    = number
-  default = 10737418240 # 10 GiB in bytes
+  default = 21474836480 # 20 GB in bytes
 }

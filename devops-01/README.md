@@ -55,11 +55,17 @@ devops-project/
 
 ## Como usar
 
-`[404 not found - Under Construction]`
+Variaveis de entrada dos modulos
+Storage
+    pool_name
+    pool_path
+    base_volume_name
+    base_image_url
 
 ## Referencias
 
 Os conteudos utilizados para leitura e aprendizado dos topicos utilizados neste projeto sao:
+- [Libvirt](https://ubuntu.com/server/docs/how-to/virtualisation/libvirt/)
 - [Terraform Documentation](https://developer.hashicorp.com/terraform/language)
 - [Terraform Module Best Practices](https://developer.hashicorp.com/terraform/language/modules/develop/composition)
 - [Terraform Sensitive Data](https://developer.hashicorp.com/terraform/language/manage-sensitive-data)
