@@ -52,6 +52,7 @@ Primeiro crie um keypair no painel EC2 e coloque em um arquivo terraform.tfvars 
     my-access-key = ""
     my-secret-key = ""
 
+```
 Variaveis de entrada
 main.tf
     VPC
@@ -69,9 +70,10 @@ ec2.auto.tfvars
     ami           = "ami-0f441bd6af0596ef7" # Imagem para instalacao na VM
     instance_type = "t3.micro" # Tipo da instancia
     av_zone       = "sa-east-1a" # Zona de hospedagem
-    key_name      = "Terraform-Key"
+    key_name      = "Terraform-Key" # Key Name
     tag_name      = "terraform-dev"
     private_ip    = "10.0.1.200" # IP Privado
+```
 
 ## Referencias
 
