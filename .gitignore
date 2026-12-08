@@ -17,3 +17,6 @@ crash.*.log
 # Ignore cert files
 *.pem
 *.csv
+
+# Ignore test environment
+/testenv/

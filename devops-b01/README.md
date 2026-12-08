@@ -1,6 +1,6 @@
 # Terraform Local no Linux
 
-Este projeto tem como objetivo dar deploy de infraestrutura modular e reutilizável no ambiente AWS utilizando Terraform.
+Este projeto tem como objetivo dar deploy de infraestrutura modular e reutilizável no ambiente AWS utilizando Terraform. O ambiente e suas dependencias ficam isolados em uma conta ja em uso.
 
 ## Tecnologias Usadas
 
@@ -48,7 +48,7 @@ Links Uteis:
 - [AWS Services Pannel](console.aws.amazon.com/console/services)
 
 Requisitos
-Primeiro crie um keypair no painel EC2 e coloque em um arquivo terraform.tfvars no formato
+Primeiro crie um keypair no painel EC2 e coloque em um arquivo terraform.tfvars no formato .pem
     my-access-key = ""
     my-secret-key = ""
 
