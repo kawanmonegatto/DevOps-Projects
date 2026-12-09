@@ -1,5 +1,5 @@
 provider "aws" {
-  region     = "sa-east-1"
-  access_key = var.my-access-key
-  secret_key = var.my-secret-key
+  region     = "us-east-2"
+  access_key = var.my_access_key
+  secret_key = var.my_secret_key
 }

@@ -1,6 +1,6 @@
 # Terraform Local no Linux
 
-Este projeto tem como objetivo dar deploy de infraestrutura modular e reutilizável no ambiente AWS utilizando Terraform. O ambiente e suas dependencias ficam isolados em uma conta ja em uso.
+Este projeto tem como objetivo dar deploy de infraestrutura modular e reutilizável no ambiente AWS utilizando Terraform.
 
 ## Tecnologias Usadas
 
@@ -12,7 +12,7 @@ Este projeto tem como objetivo dar deploy de infraestrutura modular e reutilizá
 | Modulos        | Descricao                            |
 | -------------- |:------------------------------------:|
 | ec2            | Criação das VMs                      |
-| network        | Criação de NIC                       |
+| network        | Criação de NIC (opcional)            |
 | security-group | Criação de volumes de armazenamento  |
 | vpc            | Criação de VPC-GW-Subnet-Route Table |
 
@@ -48,12 +48,14 @@ Links Uteis:
 - [AWS Services Pannel](console.aws.amazon.com/console/services)
 
 Requisitos
-Primeiro crie um keypair no painel EC2 e coloque em um arquivo terraform.tfvars no formato .pem
-    my-access-key = ""
-    my-secret-key = ""
+Usuario com chave de acesso no painel IAM
+Keypair no painel EC2
 
 ```
-Variaveis de entrada
+Variaveis de entrada com exemplo de uso
+providers.tf
+    my-access-key = ""
+    my-secret-key = ""
 main.tf
     VPC
         vpc_cidr        = "10.0.0.0/16" # Bloco IPV4 da VPC

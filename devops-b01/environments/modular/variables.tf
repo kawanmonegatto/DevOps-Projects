@@ -1,10 +1,10 @@
-variable "my-access-key" {
+variable "my_access_key" {
   type        = string
   sensitive   = true
   description = "Chave de acesso do projeto AWS"
 }
 
-variable "my-secret-key" {
+variable "my_secret_key" {
   type        = string
   sensitive   = true
   description = "Secret Key do projeto AWS"
@@ -12,19 +12,12 @@ variable "my-secret-key" {
 
 variable "server" {
   type = map(object({
+    hostname      = string
     ami           = string
     instance_type = string
     av_zone       = string
     key_name      = string
-    tag_name      = string
     private_ip    = string
+    tag_name      = string
   }))
-}
-
-variable "security_group_id" {
-  type = string
-}
-
-variable "vm_instance_id" {
-  type = list(string)
 }

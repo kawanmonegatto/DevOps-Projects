@@ -1,16 +1,16 @@
 variable "vpc_id" {
-    type = string
+  type = string
 }
 
-variable "name"   {
-    type = string
+variable "name" {
+  type = string
 }
 
 variable "group_descript" {
   type = string
 }
 
-variable "tag_name"   {
-    type = string
-    default = "Terraform-Deploy"
+variable "tag_name" {
+  type    = string
+  default = "Terraform-Deploy"
 }

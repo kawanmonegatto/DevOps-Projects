@@ -2,8 +2,8 @@ resource "aws_security_group" "this" {
   name        = var.name
   description = var.group_descript
   vpc_id      = var.vpc_id
-  tags        = { 
-    Name = var.tag_name 
+  tags = {
+    Name = var.tag_name
   }
 }
 
